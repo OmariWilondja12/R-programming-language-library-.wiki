@@ -49,4 +49,43 @@ pivot_wider() is a function in the tidyr package of R that is used for convertin
 
 
 
+____ Face Wrap____
+facet_wrap() is a function in the R programming language that is used to create a multi-panel plot by grouping the data based on a categorical variable. It is a part of the ggplot2 package, which is a popular data visualization package in R.
 
+my_data <- data.frame(
+  x = rnorm(100),
+  y = rnorm(100),
+  group = rep(c("A", "B"), each = 50)
+)
+
+**Example of face wrap**
+
+library(ggplot2)
+ggplot(my_data, aes(x, y)) +
+  geom_point() +
+  facet_wrap(~group)
+
+Face Grid
+facet_grid() is another function in the ggplot2 package in R that is similar to facet_wrap(), but it allows you to create a grid of panels based on two categorical variables
+
+
+my_data <- data.frame(
+  x = rnorm(200),
+  y = rnorm(200),
+  group = rep(c("A", "B"), each = 100),
+  color = rep(c("red", "blue"), times = 100)
+)
+
+**Example of facet Grid**
+library(ggplot2)
+
+ggplot(my_data, aes(x, y)) +
+  geom_point(aes(color = color)) +
+  facet_grid(group ~ color)
+
+__________When is the best time to use face Grid or wrap__________
+- Use facet_wrap() when you have one categorical variable that you want to use for grouping your data.
+
+- Use facet_grid() when you have two categorical variables that you want to use for grouping your data. 
+
+- Use facet_wrap() or facet_grid() when you have a large amount of data that would be difficult to visualize in a single plot. By splitting the data into separate panels, you can focus on specific subsets of the data and avoid overplotting.
