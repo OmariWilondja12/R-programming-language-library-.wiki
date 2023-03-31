@@ -1,0 +1,13 @@
+## Normal Distributions
+
+## Overview
+
+- Normal distributions are continuous distributions
+
+- All normal distributions have the same overall shape:  symmetric, unimodal, bell-shaped
+
+- The shape of the normal density curve is completely determined by its mean ($\mu$) and its standard deviation ($\sigma$)
+
+- The density function has the following formula
+
+
