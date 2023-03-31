@@ -1,0 +1,10 @@
+dnorm, pnorm, qnorm, and rnorm are four commonly used functions in R for working with the normal distribution:
+
+dnorm(x, mean = 0, sd = 1, log = FALSE) calculates the probability density function (PDF) of the normal distribution at a given value x. The mean and sd arguments specify the mean and standard deviation of the normal distribution, respectively. If log = TRUE, the function returns the log-density.
+
+pnorm(q, mean = 0, sd = 1, lower.tail = TRUE, log.p = FALSE) calculates the cumulative distribution function (CDF) of the normal distribution at a given quantile q. The mean and sd arguments specify the mean and standard deviation of the normal distribution, respectively. If lower.tail = TRUE (the default), the function returns the probability that a random observation from the normal distribution is less than or equal to q; if lower.tail = FALSE, the function returns the probability that a random observation is greater than q. If log.p = TRUE, the function returns the log-probability.
+
+qnorm(p, mean = 0, sd = 1, lower.tail = TRUE, log.p = FALSE) calculates the quantile of the normal distribution corresponding to a given probability p. The mean and sd arguments specify the mean and standard deviation of the normal distribution, respectively. If lower.tail = TRUE (the default), the function returns the value q such that pnorm(q) = p; if lower.tail = FALSE, the function returns the value q such that pnorm(q, lower.tail = FALSE) = p. If log.p = TRUE, the function returns the log-probability.
+rnorm(n, mean = 0, sd = 1) generates n random values from a normal distribution with mean mean and st
+andard deviation sd.
+These functions can be useful for performing various statistical calculations and simulations involving the normal distribution.
