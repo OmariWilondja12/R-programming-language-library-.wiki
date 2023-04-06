@@ -10,7 +10,7 @@ rbinom(10, 20, 0.5)
 
 **What is pbinom:**
 
-pbinom is a function in R that calculates the cumulative probability distribution function (CDF) for a binomial distribution. The CDF gives the probability that the random variable takes a value less than or equal to a given value. In other words, pbinom calculates the probability of getting k or fewer successes in n independent Bernoulli trials, each with a probability of success p.
+pbinom is a function in R that calculates the cumulative probability distribution function (CDF) for a binomial distribution. The CDF gives the probability that the random variable takes a value less than or equal to a given value. In other words, pbinom calculates the probability of getting k or fewer successes in n independent Bernoulli trials, each with a probability of success p. 
 
 The pbinom function takes three arguments: the number of successes k, the total number of trials n, and the probability of success p. It returns the probability that the number of successes in n trials is less than or equal to k. Here's an example usage of pbinom:
 
